@@ -17,7 +17,7 @@ function UserProfile({ menuStatus, setMenuStatus }: PropsType) {
       try {
         const token = localStorage.getItem("token");
         const response = await axios.get(
-          "http://localhost:3000/api/auth/user-info",
+          "https://smart-cart-backend-rdm3.onrender.com/api/auth/user-info",
           {
             headers: {
               Authorization: `Bearer ${token}`,

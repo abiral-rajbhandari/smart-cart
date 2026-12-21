@@ -31,7 +31,7 @@ function ListItem() {
       try {
         const token = localStorage.getItem("token");
 
-        const response = await axios.get("http://localhost:3000/api/items", {
+        const response = await axios.get("https://smart-cart-backend-rdm3.onrender.com/api/items", {
           headers: {
             Authorization: `Bearer ${token}`,
           },
@@ -77,7 +77,7 @@ function ListItem() {
       // EDIT ITEM
       if (editId) {
         const response = await axios.put(
-          `http://localhost:3000/api/items/${editId}`,
+          `https://smart-cart-backend-rdm3.onrender.com/api/items/${editId}`,
           items,
           {
             headers: {
@@ -97,7 +97,7 @@ function ListItem() {
         // ADD ITEM
       } else {
         const response = await axios.post(
-          "http://localhost:3000/api/items",
+          "https://smart-cart-backend-rdm3.onrender.com/api/items",
           items,
           {
             headers: {
@@ -123,7 +123,7 @@ function ListItem() {
     try {
       const token = localStorage.getItem("token");
       const response = await axios.patch(
-        `http://localhost:3000/api/items/${id}/toggle`,
+        `https://smart-cart-backend-rdm3.onrender.com/api/items/${id}/toggle`,
         {},
         {
           headers: {
@@ -161,7 +161,7 @@ function ListItem() {
     try {
       const token = localStorage.getItem("token");
 
-      await axios.delete(`http://localhost:3000/api/items/${id}`, {
+      await axios.delete(`https://smart-cart-backend-rdm3.onrender.com/api/items/${id}`, {
         headers: {
           Authorization: `Bearer ${token}`,
         },

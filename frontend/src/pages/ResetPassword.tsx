@@ -24,7 +24,7 @@ function ResetPassword() {
 
     try {
       setIsLoading(true);
-      const response = await axios.post("http://localhost:3000/api/auth/reset-password", {newPassword: formData.newPassword, token });
+      const response = await axios.post("https://smart-cart-backend-rdm3.onrender.com/api/auth/reset-password", {newPassword: formData.newPassword, token });
       const successMessage = response.data.message;
       toast.success(successMessage);
       setFormData({ newPassword: "" });

@@ -30,7 +30,7 @@ function Register() {
       }
       setIsLoading(true);
       const response = await axios.post(
-        "http://localhost:3000/api/auth/register",
+        "https://smart-cart-backend-rdm3.onrender.com/api/auth/register",
         formData
       );
       setFormData({ name: "", email: "", password: "" });
