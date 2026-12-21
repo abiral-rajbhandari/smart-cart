@@ -1,7 +1,7 @@
 const express = require("express");
 const router = express.Router();
 const { loginUser, registerUser, verifyEmail, forgotPassword, resetPassword, getUserInfo } = require("../controllers/authController");
-const verifyToken = require("../middleware/authMIddleware");
+const verifyToken = require("../middleware/authMiddleware");
 
 router.post("/login", loginUser);
 router.post("/register", registerUser);
