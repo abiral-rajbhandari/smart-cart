@@ -25,7 +25,7 @@ function Login() {
     setIsLoading(true);
     try {
       const response = await axios.post(
-        "http://localhost:3000/api/auth/login",
+        "https://smart-cart-backend-rdm3.onrender.com/api/auth/login",
         formData
       );
       const token = response.data.token;

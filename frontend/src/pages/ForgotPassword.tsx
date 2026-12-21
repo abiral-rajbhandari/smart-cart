@@ -12,7 +12,7 @@ function ForgotPassword() {
     event.preventDefault();
     try {
       setIsLoading(true);
-      const response = await axios.post("http://localhost:3000/api/auth/forgot-password", formData);
+      const response = await axios.post("https://smart-cart-backend-rdm3.onrender.com/api/auth/forgot-password", formData);
       const successMessage = response.data.message;
       toast.success(successMessage);
       setFormData({ email: "" });
