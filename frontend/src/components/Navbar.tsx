@@ -10,7 +10,7 @@ function Navbar() {
         {/* container: set max-width then mx-auto to center div horizontally. */}
         <div className="container mx-auto px-6 h-20 flex justify-between items-center">
           <a href="/" className="text-2xl font-bold ">
-            Shopping List
+            SmartCart
           </a>
           <button
             onClick={() => setMenuStatus(!menuStatus)}
